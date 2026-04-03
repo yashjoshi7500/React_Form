@@ -1,0 +1,72 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+
+body{
+  background: linear-gradient(115deg, #52d5e1 10%, #ad00ff 90%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+input{
+  width: 250px;
+  display: block;
+  border: 2px solid #777;
+  height: 30px;
+  font-size: 15px;
+}
+
+
+/* .button{
+  height: 30px;
+  width: 250px;
+  background: linear-gradient(115deg, #52d5e1 10%, #ad00ff 90%);
+  color: white;
+  text-decoration: underline;
+}
+
+.button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+  opacity: 0.6;
+} */
+
+
+
+button{
+  height: 30px;
+  width: 250px;
+  background: linear-gradient(115deg, #52d5e1 10%, #ad00ff 90%);
+  color: white;
+  text-decoration: underline;
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+#root{
+  background-color: white;
+  padding: 50px;
+  border-radius: 5px;
+}
+  
+.error{
+  color: red;
+  
+  font-size: 15px;
+}
+
+.errorInput {
+  border-color: red;
+}
+
+.successInput {
+  border-color: green;
+}
+
